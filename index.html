@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SpaceX Crew</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="container">
+
+    <img src="spacex-logo.png" alt="SpaceX" class="logo">
+
+    <div class="top-line"></div>
+
+    <div class="content">
+
+      <div class="sidebar">
+        <label for="agencySelect">Агенція</label>
+
+        <select id="agencySelect">
+          <option value="all">Всі</option>
+          <option value="NASA">NASA</option>
+          <option value="ESA">ESA</option>
+          <option value="JAXA">JAXA</option>
+        </select>
+
+        <button id="showBtn">Показати</button>
+      </div>
+
+      <div class="cards-section">
+        <h1 class="title">Космонавти</h1>
+
+        <div class="cards" id="cards"></div>
+
+        <div class="loading" id="loading">
+          Завантаження...
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
